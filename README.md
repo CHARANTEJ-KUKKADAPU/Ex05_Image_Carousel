@@ -1,5 +1,5 @@
 # Ex05 Image Carousel
-## Date: 08-04-2026
+## Date: 08-12-2026
 ## Name : KUKKADAPU CHARAN TEJ
 ## Reg No : 212224040167
 
