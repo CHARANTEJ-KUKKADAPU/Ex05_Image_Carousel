@@ -444,7 +444,9 @@ body {
 ```
 
 ## OUTPUT
-The Image Carousel displays five minimalist slides with smooth wrap-around Previous/Next buttons, clickable pagination dots, a slide counter, Play/Pause auto-rotation every 3 seconds, keyboard arrow support, and a footer displaying `KUKKADAPU CHARAN TEJ | 212224040167`.
+
+<img width="1600" height="950" alt="image" src="https://github.com/user-attachments/assets/e4a03613-53ee-417c-8ae7-f582b812c627" />
+
 
 ## RESULT
 The program for creating an Image Carousel using React hooks is executed successfully.
